@@ -1,6 +1,6 @@
-# RegWatch digest, run 2026-12-11T06:45:20Z
+# RegWatch digest, run 2026-12-12T06:42:32Z
 
-8 new or revised publications across 11 sources.
+6 new or revised publications across 11 sources.
 
 **Degraded sources:** ansm-news (parsed 0 items (selector or feed format changed?))
 
@@ -8,27 +8,25 @@
 
 | Priority | Change | Category | Severity | Lang | Authority | Title |
 |---:|---|---|---|---|---|---|
-| 90 | new | safety_alert | high | en | Health Canada | [EVIS EXERA III Duodenovideoscope](https://recalls-rappels.canada.ca/en/alert-recall/evis-exera-iii-duodenovideoscope-2) |
-| 70 | new | safety_alert | medium | en | Health Canada | [CT Scanner Aquilion Serve and Aquilion Serve SP](https://recalls-rappels.canada.ca/en/alert-recall/ct-scanner-aquilion-serve-and-aquilion-serve-sp) |
-| 70 | new | safety_alert | medium | en | Health Canada | [Icon 25 hCG Urine/Serum](https://recalls-rappels.canada.ca/en/alert-recall/icon-25-hcg-urineserum) |
-| 55 | new | supply | medium | es | AEMPS (Spain) | [La AEMPS participa en la conferencia de clausura del proyecto CHESSMEN en Lisboa](https://www.aemps.gob.es/informa/la-aemps-participa-en-la-conferencia-de-clausura-del-proyecto-chessmen-en-lisboa/) |
-| 45 | revised | guidance | medium | en | PMDA (Japan) | [[YAKKYOKUKATA]Implementation of PDG harmonized texts into Japanese Pharmacopoeia (Monographs) updated](https://www.pmda.go.jp/english/rs-sb-std/standards-development/jp/0026.html) |
-| 45 | revised | guidance | medium | en | PMDA (Japan) | [[YAKKYOKUKATA]Implementation of PDG harmonized texts into Japanese Pharmacopoeia (General Chapters) updated](https://www.pmda.go.jp/english/rs-sb-std/standards-development/jp/0027.html) |
-| 5 | revised | other | low | en | PMDA (Japan) | [[SHINSA]Approach to Tolerability Assessment in Japanese Patients for Anti-cancer Agents for Which Clinical Development Is Preceding Outside Japan (Early Consideration) posted.](https://www.pmda.go.jp/english/review-services/regulatory-info/0005.html) |
-| 5 | new | other | low | ja | PMDA (Japan) | [[PMDA]報告受付サイトの停止について[391KB]（2026年12月11日）](https://www.pmda.go.jp/about-pmda/news-release/0108.pdf) |
+| 90 | new | recall | high | en | Health Canada | [Reusable Electrosurgical Snares; Snare Wires](https://recalls-rappels.canada.ca/en/alert-recall/reusable-electrosurgical-snares-snare-wires) |
+| 60 | new | safety_alert | low | es | AEMPS (Spain) | [Reunión del Comité de Medicamentos de Uso Humano de diciembre de 2026](https://www.aemps.gob.es/informa/reunion-del-comite-de-medicamentos-de-uso-humano-de-diciembre-de-2026/) |
+| 35 | new | guidance | low | en | EMA (EU) | [Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026](https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026) |
+| 25 | new | approval | low | es | AEMPS (Spain) | [Reunión del Comité de Medicamentos Veterinarios de diciembre de 2026](https://www.aemps.gob.es/informa/reunion-del-comite-de-medicamentos-veterinarios-de-diciembre-de-2026/) |
+| 25 | new | approval | low | en | EMA (EU) | [New medicine for rare progressive bile duct disease recommended for authorisation](https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation) |
+| 5 | new | other | low | en | EMA (EU) | [EMA Management Board: highlights of December 2026 meeting](https://www.ema.europa.eu/en/news/ema-management-board-highlights-december-2026-meeting) |
 
 ## Source health
 
 | Source | Status | Items | New | Revised | Time (ms) | Via | Error |
 |---|---|---:|---:|---:|---:|---|---|
-| mhra-alerts | ok | 50 | 0 | 0 | 11 | http |  |
-| mhra-dsu | ok | 50 | 0 | 0 | 8 | http |  |
-| ema-news | ok | 8 | 0 | 0 | 33 | http |  |
-| hc-recalls | ok | 3 | 3 | 0 | 13 | http |  |
-| ansm-news | empty | 0 | 0 | 0 | 110 | http | parsed 0 items (selector or feed format changed?) |
-| aemps-news | ok | 30 | 1 | 0 | 599 | http |  |
-| pmda-ja | ok | 7 | 1 | 0 | 166 | http |  |
-| pmda-en | ok | 15 | 0 | 3 | 179 | http |  |
+| mhra-alerts | ok | 50 | 0 | 0 | 21 | http |  |
+| mhra-dsu | ok | 50 | 0 | 0 | 195 | http |  |
+| ema-news | ok | 11 | 3 | 0 | 15 | http |  |
+| hc-recalls | ok | 3 | 1 | 0 | 7 | http |  |
+| ansm-news | empty | 0 | 0 | 0 | 140 | http | parsed 0 items (selector or feed format changed?) |
+| aemps-news | ok | 30 | 2 | 0 | 708 | http |  |
+| pmda-ja | ok | 7 | 0 | 0 | 132 | http |  |
+| pmda-en | ok | 15 | 0 | 0 | 139 | http |  |
 | cdsco-notices | skipped | 0 | 0 | 0 | 0 | http | refuses cloud IPs; runs from a local machine |
 | fda-recalls | skipped | 0 | 0 | 0 | 0 | browser | refuses cloud IPs; runs from a local machine |
-| openfda-drug-recalls | ok | 50 | 0 | 0 | 168 | http |  |
+| openfda-drug-recalls | ok | 50 | 0 | 0 | 132 | http |  |
