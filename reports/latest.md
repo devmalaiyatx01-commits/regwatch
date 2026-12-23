@@ -1,31 +1,29 @@
-# RegWatch digest, run 2026-12-23T07:40:59Z
+# RegWatch digest, run 2026-12-23T19:41:40Z
 
-7 new or revised publications across 11 sources.
+5 new or revised publications across 11 sources.
 
 ## Changes this run
 
 | Priority | Change | Category | Severity | Lang | Authority | Title |
 |---:|---|---|---|---|---|---|
-| 70 | revised | safety_alert | medium | en | PMDA (Japan) | [[ANZEN]Revisions of PRECAUTIONS: Semaglutide (genetical recombination) ,etc.posted](https://www.pmda.go.jp/english/safety/info-services/drugs/revision-of-precautions/0014.html) |
-| 70 | new | safety_alert | medium | en | PMDA (Japan) | [[ANZEN]PMDA Risk Communication: Onasemnogene abeparvovec etc. posted](https://www.pmda.go.jp/english/safety/info-services/ctp/0006.html) |
-| 70 | new | safety_alert | medium | ja | PMDA (Japan) | [[PMDA]年末年始におけるPMDAウェブサイトの安全性情報の閲覧制限について[233KB]（2026年12月23日）](https://www.pmda.go.jp/about-pmda/news-release/0110.pdf) |
-| 25 | revised | approval | low | en | PMDA (Japan) | [[SHINSA]CDx approved for identifying eligible patients (Updated)](https://www.pmda.go.jp/english/rs-sb-std/rs/0027.html) |
-| 25 | revised | approval | low | en | PMDA (Japan) | [[SHINSA]List of Approved Drugs: April 2004 to June 2026](https://www.pmda.go.jp/english/review-services/reviews/approved-information/drugs/0002.html) |
-| 5 | revised | other | low | pt | PMDA (Japan) | [[KOKUSAI]PMDA Updates (2026 No.4) posted](https://www.pmda.go.jp/english/int-activities/outline/0006.html) |
-| 5 | new | other | low | ja | PMDA (Japan) | [[PMDA]年末年始におけるPMDAおくすりサーチの閲覧制限について[233KB]（2026年12月23日）](https://www.pmda.go.jp/about-pmda/news-release/0111.pdf) |
+| 70 | new | safety_alert | medium | en | Health Canada | [Plum Solo™ and Plum Duo™ Precision IV Pump](https://recalls-rappels.canada.ca/en/alert-recall/plum-solotm-and-plum-duotm-precision-iv-pump) |
+| 70 | new | safety_alert | medium | en | Health Canada | [Instinct® Plus Endoscopic Clipping Device](https://recalls-rappels.canada.ca/en/alert-recall/instinctr-plus-endoscopic-clipping-device-0) |
+| 55 | new | supply | medium | fr | ANSM (France) | [Tensions en clomipramine : évitez les initiations de traitement](https://ansm.sante.fr/actualites/tensions-en-clomipramine-evitez-les-initiations-de-traitement) |
+| 45 | new | guidance | medium | fr | ANSM (France) | [Décision du 17/12/2026 portant modification au registre des groupes hybrides mentionné à l’article L. 5121-10 du code de la santé publique](https://ansm.sante.fr/actualites/decision-du-17-12-2026-portant-modification-au-registre-des-groupes-hybrides-mentionne-a-larticle-l-5121-10-du-code-de-la-sante-publique) |
+| 5 | new | other | low | es | AEMPS (Spain) | [La Comisión Europea publica el primer informe de evaluación clínica conjunta en el que la AEMPS ha participado como coevaluador](https://www.aemps.gob.es/informa/la-comision-europea-publica-el-primer-informe-de-evaluacion-clinica-conjunta-en-el-que-la-aemps-ha-participado-como-coevaluador/) |
 
 ## Source health
 
 | Source | Status | Items | New | Revised | Time (ms) | Via | Error |
 |---|---|---:|---:|---:|---:|---|---|
-| mhra-alerts | ok | 50 | 0 | 0 | 4 | http |  |
-| mhra-dsu | ok | 50 | 0 | 0 | 4 | http |  |
-| ema-news | ok | 16 | 0 | 0 | 8 | http |  |
-| hc-recalls | ok | 3 | 0 | 0 | 3 | http |  |
-| ansm-news | empty | 0 | 0 | 0 | 114 | http | parsed 0 items (selector or feed format changed?) |
-| aemps-news | ok | 30 | 0 | 0 | 749 | http |  |
-| pmda-ja | ok | 12 | 2 | 0 | 164 | http |  |
-| pmda-en | ok | 21 | 1 | 4 | 210 | http |  |
+| mhra-alerts | ok | 50 | 0 | 0 | 14 | http |  |
+| mhra-dsu | ok | 50 | 0 | 0 | 17 | http |  |
+| ema-news | ok | 16 | 0 | 0 | 13 | http |  |
+| hc-recalls | ok | 3 | 2 | 0 | 21 | http |  |
+| ansm-news | ok | 2 | 2 | 0 | 186 | http |  |
+| aemps-news | ok | 30 | 1 | 0 | 1010 | http |  |
+| pmda-ja | ok | 12 | 0 | 0 | 140 | http |  |
+| pmda-en | ok | 21 | 0 | 0 | 142 | http |  |
 | cdsco-notices | skipped | 0 | 0 | 0 | 0 | http | refuses cloud IPs; runs from a local machine |
 | fda-recalls | skipped | 0 | 0 | 0 | 0 | browser | refuses cloud IPs; runs from a local machine |
-| openfda-drug-recalls | ok | 50 | 0 | 0 | 356 | http |  |
+| openfda-drug-recalls | ok | 50 | 0 | 0 | 83 | http |  |
